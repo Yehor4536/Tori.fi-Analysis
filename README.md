@@ -11,7 +11,7 @@
 *Sample size* - Not enough big to make judgements confidantly;
 *Visualizations* - Boxplot and scatter(price/positions)...
 
-**Other information**: These 2 codes(scraping and analysis) are here: *"https://github.com/Yehor4536/Tori.fi-Analysis/blob/main/Tori_analysis.VC27.ipynb"*(A)
-                                                                here: *"https://github.com/Yehor4536/Tori.fi-Analysis/blob/main/tori_parser_VC27.py"*(S)
-*All conclusions and information are at the very bottom of the code(A)*...
-____________________________________________________________________________________________________________________________________________________________________
+**Other information**: These 2 codes(scraping and analysis) are here(Analysis: *"https://github.com/Yehor4536/Tori.fi-Analysis/blob/main/Tori_analysis.VC27.ipynb"*
+                                                                here(Scraping): *"https://github.com/Yehor4536/Tori.fi-Analysis/blob/main/tori_parser_VC27.py"*
+*All conclusions and information are at the very bottom of the code()*...
+_____________________________________________________________________________________________________________________________________________________________________
